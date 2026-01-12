@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --bg: #f7f8fc;
+    --card: #ffffff;
+    --primary: #5b6cff;
+    --primary-soft: #eef0ff;
+    --success: #16a34a;
+    --danger: #ef4444;
+    --warning: #f59e0b;
+    --text-main: #1f2937;
+    --text-muted: #6b7280;
+}
+
+body {
+    background-color: var(--bg);
+    font-family: 'Inter', sans-serif;
+    color: var(--text-main);
+    margin: 0;
+}
+
+/* NAVBAR */
+.navbar {
+    background: white !important;
+    border-radius: 16px;
+    margin: 20px;
+    padding: 14px 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+}
+
+.navbar-brand {
+    font-weight: 800;
+    color: var(--primary) !important;
+}
+
+/* CARD UMUM */
+.card {
+    background: var(--card);
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+.gate-card:hover {
+    transform: translateY(-6px);
+}
+
+/* STAT CARD */
+.card small {
+    letter-spacing: 0.5px;
+}
+
+/* GATE NUMBER */
+.gate-number {
+    font-size: 2.8rem;
+    font-weight: 800;
+    text-align: center;
+    margin: 15px 0;
+    color: var(--primary);
+}
+
+/* STATUS BORDER */
+.status-available { border-top: 6px solid var(--success); }
+.status-occupied { border-top: 6px solid var(--danger); }
+.status-cleaning { border-top: 6px solid var(--warning); }
+.status-maintenance { border-top: 6px solid #9ca3af; opacity: 0.7; }
+
+/* BUTTON */
+.btn {
+    border-radius: 14px;
+    font-weight: 600;
+    padding: 10px 14px;
+}
+
+.btn-primary {
+    background: var(--primary);
+    border: none;
+}
+
+.btn-success {
+    background: var(--success);
+    border: none;
+}
+
+.btn-danger {
+    background: var(--danger);
+    border: none;
+}
+
+.btn-warning {
+    background: var(--warning);
+    border: none;
+    color: white;
+}
+
+/* BADGE */
+.badge {
+    background: var(--primary-soft) !important;
+    color: var(--primary) !important;
+    font-weight: 600;
+    border-radius: 10px;
+}
+
+/* FORM */
+.form-control,
+.form-select {
+    border-radius: 14px;
+    padding: 10px 12px;
+    border: 1px solid #e5e7eb;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary);
+    box-shadow: none;
+}
+
+/* PROGRESS */
+.progress {
+    height: 8px;
+    border-radius: 8px;
+    background: #e5e7eb;
+}
+
+.progress-bar {
+    background: var(--primary);
+}
+
+/* OVERSTAY */
+.overstay-danger {
+    border: 2px solid var(--danger);
+    background: #fff5f5;
+}
+
+/* DROPDOWN */
+.dropdown-menu {
+    border-radius: 14px;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* MODAL */
+.modal-content {
+    border-radius: 20px;
+}
+
+/* CLEANING STATE */
+.spinner-border {
+    width: 1.5rem;
+    height: 1.5rem;
+}
